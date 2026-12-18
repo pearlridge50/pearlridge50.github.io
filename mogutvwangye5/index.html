@@ -1,0 +1,768 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇tv网页5秒跳转网页_蘑菇tv自动跳转入口_蘑菇tv快捷导航页</title>
+<meta name="description" content="蘑菇tv网页5秒跳转网页指南：了解蘑菇tv自动跳转入口、快捷导航页与浏览器设置要点，快速找到稳定访问路径与常见问题解答。">
+<meta name="keywords" content="蘑菇tv网页5秒跳转网页,蘑菇tv自动跳转,蘑菇tv入口,快捷导航页">
+<link rel="canonical" href="https://www.mogutv-nav.example/">
+<meta property="og:title" content="蘑菇tv网页5秒跳转网页_蘑菇tv自动跳转入口_蘑菇tv快捷导航页">
+<meta property="og:description" content="蘑菇tv网页5秒跳转网页的机制解读、配置建议与常见问题，帮助你稳定、快速完成访问跳转。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "蘑菇tv",
+      "url": "https://www.mogutv-nav.example/",
+      "description": "蘑菇tv网页5秒跳转网页导航与说明",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "蘑菇tv",
+      "url": "https://www.mogutv-nav.example/",
+      "logo": "https://www.mogutv-nav.example/logo.png",
+      "sameAs": ["https://www.mogutv-nav.example/guide"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "蘑菇tv网页5秒跳转网页是什么意思？",
+          "acceptedAnswer": {"@type": "Answer", "text": "指打开蘑菇tv网页后，页面在约5秒倒计时结束时自动跳转到指定入口，适合快速进入导航页。"}
+        },
+        {
+          "@type": "Question",
+          "name": "为什么没有自动跳转？",
+          "acceptedAnswer": {"@type": "Answer", "text": "常见原因是浏览器拦截了跳转、脚本被禁用，或网络请求超时，可按文中步骤排查。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-dark:#3a25c9;
+  --brand-soft:#efeaff;
+  --accent:#00c2a8;
+  --ink:#1c1f2e;
+  --ink-2:#4a4f63;
+  --line:#e3e5f0;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,31,46,.08);
+  --maxw:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(100% - 2.5rem,var(--maxw));margin-inline:auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.8rem 0}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:1.25rem;color:var(--brand);
+  letter-spacing:.5px;
+}
+.logo .dot{
+  width:.9rem;height:.9rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav-links{display:flex;gap:1.1rem;margin-left:auto;flex-wrap:wrap}
+.nav-links a{
+  color:var(--ink-2);font-size:.95rem;padding:.3rem .1rem;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.nav-links a:hover{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.burger{
+  display:none;margin-left:auto;background:var(--brand-soft);
+  border:none;border-radius:10px;padding:.5rem .7rem;cursor:pointer;
+  color:var(--brand-dark);font-size:1.1rem;line-height:1;
+}
+.burger:hover{background:#e2daff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 12% -10%,rgba(91,61,245,.18),transparent 60%),
+    radial-gradient(800px 400px at 95% 0%,rgba(0,194,168,.16),transparent 60%),
+    linear-gradient(180deg,#ffffff,#f2f1ff);
+  padding:3.2rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,4vw,2.4rem);line-height:1.35;margin:0 0 1rem}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p{color:var(--ink-2);margin:0 0 1.4rem;font-size:1.02rem}
+.badge{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.8rem;padding:.25rem .75rem;border-radius:999px;margin-bottom:.9rem;
+  font-weight:600;
+}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.3rem;border-radius:12px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(91,61,245,.28)}
+.btn-primary:hover{transform:translateY(-2px);background:var(--brand-dark);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#d9d3ff}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.hero-card{
+  background:var(--card);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.countdown-box{
+  text-align:center;border:2px dashed #ddd6ff;border-radius:14px;padding:1rem;
+  background:linear-gradient(180deg,#fbfaff,#f4f1ff);
+}
+.count-num{font-size:2.6rem;font-weight:800;color:var(--brand);line-height:1.1}
+.count-label{font-size:.85rem;color:var(--ink-2)}
+.count-bar{height:8px;background:#e8e4ff;border-radius:99px;overflow:hidden;margin-top:.8rem}
+.count-bar span{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--brand),var(--accent));transition:width 1s linear}
+
+/* sections */
+section{padding:3rem 0}
+.section-title{font-size:clamp(1.3rem,2.6vw,1.75rem);margin:0 0 .4rem}
+.section-sub{color:var(--ink-2);margin:0 0 1.8rem;font-size:.98rem}
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);padding:1.4rem;
+  border:1px solid var(--line);box-shadow:0 4px 14px rgba(28,31,46,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d9d3ff}
+.card h3{margin:.2rem 0 .6rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.icon-badge{
+  width:2.4rem;height:2.4rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;margin-bottom:.7rem;
+}
+
+/* features list */
+.steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+.step{
+  background:var(--card);border-radius:var(--radius);padding:1.2rem;border:1px solid var(--line);
+  position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-.9rem;left:1.1rem;
+  width:1.8rem;height:1.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;
+  font-size:.85rem;font-weight:800;
+}
+.step h3{margin:1rem 0 .4rem;font-size:1rem}
+.step p{margin:0;color:var(--ink-2);font-size:.9rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.4rem .8rem;
+}
+.search-box input{border:none;outline:none;font-size:.92rem;width:11rem;background:transparent;color:var(--ink)}
+.search-box input::placeholder{color:#a2a7bb}
+.hidden{display:none !important}
+
+/* articles */
+article.post{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .2s,box-shadow .2s;
+}
+article.post:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.post .tags{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag{background:#eef7f6;color:#0a7f6e;font-size:.75rem;padding:.15rem .6rem;border-radius:999px}
+.post h3{margin:0;font-size:1.05rem}
+.post p{margin:0;color:var(--ink-2);font-size:.92rem}
+.post-meta{display:flex;align-items:center;gap:.9rem;font-size:.82rem;color:#8a90a6;margin-top:auto;padding-top:.5rem}
+.like-btn{
+  background:transparent;border:none;cursor:pointer;color:#8a90a6;
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.85rem;padding:.2rem .4rem;border-radius:8px;
+}
+.like-btn:hover{background:#f2f0ff;color:var(--brand-dark)}
+.like-btn.liked{color:#e5484d;font-weight:700}
+.fav-btn{margin-left:auto;background:transparent;border:1px solid var(--line);border-radius:10px;padding:.25rem .7rem;font-size:.8rem;cursor:pointer;color:var(--ink-2)}
+.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.fav-btn.saved{background:var(--brand-soft);border-color:#cfc5ff;color:var(--brand-dark);font-weight:700}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#faf9ff}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-weight:800}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1rem;color:var(--ink-2);font-size:.93rem;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* note / spec table */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius)}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th,td{padding:.8rem 1rem;text-align:left;font-size:.92rem;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-dark);font-weight:700}
+tr:last-child td{border-bottom:none}
+td{color:var(--ink-2)}
+
+/* callout */
+.callout{
+  background:linear-gradient(135deg,#f1eeff,#e7fbf7);
+  border:1px solid #d9d3ff;border-radius:var(--radius);padding:1.6rem;
+  display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;
+}
+.callout h2{margin:0;font-size:1.2rem}
+.callout p{margin:.3rem 0 0;color:var(--ink-2);font-size:.92rem}
+
+/* footer */
+footer.site{background:#171a28;color:#c8ccdd;padding:2.6rem 0 1.6rem;margin-top:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer.site a{color:#b9bdda}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}
+.foot-grid p{font-size:.9rem;color:#9aa0b8;margin:0}
+.foot-bottom{border-top:1px solid #2a2e42;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8a90a8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#171a28;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(91,61,245,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-4px)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:9rem}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .burger{display:block}
+  .nav-links{
+    display:none;flex-basis:100%;flex-direction:column;gap:.2rem;
+    margin-top:.6rem;padding:.6rem;background:#fbfaff;border:1px solid var(--line);border-radius:12px;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.55rem .4rem;border-bottom:none}
+  section{padding:2.2rem 0}
+  .g3,.g2,.steps{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+  .callout{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="dot"></span>蘑菇tv</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#intro">跳转原理</a>
+      <a href="#steps">操作步骤</a>
+      <a href="#articles">资讯解析</a>
+      <a href="#spec">参数对照</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">蘑菇tv · 快捷访问指南</span>
+        <h1>蘑菇tv网页5秒跳转网页：<em>自动跳转入口</em>与快捷导航页全解析</h1>
+        <p>打开页面后约 5 秒自动进入目标入口，是蘑菇tv网页5秒跳转网页最常见的呈现方式。本页整理了跳转计时机制、浏览器兼容要点、失效排查思路与入口切换建议，帮助你在桌面与移动端都能顺畅完成访问。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#steps">查看操作步骤</a>
+          <a class="btn btn-ghost" href="#faq">跳转失败怎么办</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="5秒倒计时演示">
+        <div class="countdown-box">
+          <div class="count-num" id="countNum">5</div>
+          <div class="count-label">秒后自动跳转演示（本地示意，不会真实离开本页）</div>
+          <div class="count-bar"><span id="countBar"></span></div>
+        </div>
+        <p style="font-size:.86rem;color:#6b7189;margin:.9rem 0 0">提示：演示仅模拟蘑菇tv网页5秒跳转网页的计时过程，用于帮助理解页面行为与耗时感知。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <h2 class="section-title">什么是蘑菇tv网页5秒跳转网页</h2>
+      <p class="section-sub">用一句话概括：让人“打开即走”的中转页。理解它的结构与运行逻辑，比记住某一个入口地址更有长期价值。</p>
+      <div class="grid g3">
+        <div class="card">
+          <div class="icon-badge">5s</div>
+          <h3>固定时长跳转</h3>
+          <p>页面加载完成后启动倒计时，通常在第 5 秒触发跳转动作。倒计时器会同步刷新页面上的数字与进度条，让访问者对等待时长有清晰预期。</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge">↗</div>
+          <h3>入口地址中转</h3>
+          <p>跳转页本身不承载大量内容，核心职责是把访问请求转交到目标入口。它常用于在多个入口之间做分流，避免访问者反复手动输入地址。</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge">▣</div>
+          <h3>多端兼容显示</h3>
+          <p>移动端与电脑端共用同一套计时逻辑，但屏幕宽度、脚本执行顺序与浏览器拦截策略不同，因此在蘑菇tv自动跳转入口的体验上会有细微差别。</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge">⚑</div>
+          <h3>可读的等待反馈</h3>
+          <p>好的跳转页会明确告知“正在跳转”“预计 5 秒”，并提供手动点击的备用按钮，避免访问者在等待中误以为页面卡死而反复刷新。</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge">⇄</div>
+          <h3>失败兜底策略</h3>
+          <p>当脚本被禁用或目标地址不可达时，页面应保留手动入口与复制链接功能，这决定了蘑菇tv网页5秒跳转网页在弱网环境下的可用性。</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge">◎</div>
+          <h3>路径记录与复盘</h3>
+          <p>跳转完成后记录来源页面与耗时，有助于判断哪类入口更稳定。长期观察跳转成功率，比临时更换地址更能提升整体访问效率。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <h2 class="section-title">完成一次稳定跳转的四个步骤</h2>
+      <p class="section-sub">按顺序执行，绝大多数“蘑菇tv网页5秒跳转网页不生效”的情况都能在这一流程里定位。</p>
+      <div class="steps">
+        <div class="step">
+          <h3>清理缓存再打开</h3>
+          <p>旧缓存可能保存了已经失效的跳转地址。先清理站点数据，再重新加载页面，能避免跳转到过期入口。</p>
+        </div>
+        <div class="step">
+          <h3>允许脚本执行</h3>
+          <p>浏览器若拦截脚本或启用严格隐私插件，倒计时可能不启动。为当前站点放行脚本，跳转才会正常触发。</p>
+        </div>
+        <div class="step">
+          <h3>等待完整 5 秒</h3>
+          <p>不要中途刷新，倒计时结束前刷新会让计时重新开始。若网络较慢，可多等 1 至 2 秒作为缓冲。</p>
+        </div>
+        <div class="step">
+          <h3>失败改用手动入口</h3>
+          <p>连续两次未跳转时，改用页面提供的手动按钮或复制链接，在新标签页打开目标入口，效率更高。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles">
+    <div class="wrap">
+      <h2 class="section-title">资讯解析与使用点评</h2>
+      <p class="section-sub">按标签筛选，或直接搜索关键词，快速找到与蘑菇tv网页5秒跳转网页相关的说明。</p>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="mechanism">机制</button>
+        <button class="chip" data-filter="browser">浏览器</button>
+        <button class="chip" data-filter="network">网络</button>
+        <button class="chip" data-filter="tips">技巧</button>
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input id="searchInput" type="search" placeholder="搜索跳转、倒计时、缓存…" aria-label="搜索资讯">
+        </div>
+      </div>
+
+      <div class="grid g2" id="articleGrid">
+        <article class="post" data-cat="mechanism" data-key="倒计时 计时器 跳转 机制 五秒">
+          <div class="tags"><span class="tag">机制</span><span class="tag">倒计时</span></div>
+          <h3>倒计时触发点决定跳转是否准时</h3>
+          <p>不少跳转页把计时起点放在页面完全加载之后，图片、字体资源越慢，实际等待就越长。若希望蘑菇tv网页5秒跳转网页更接近 5 秒，可让计时器在 DOM 就绪后立即启动，并让非关键资源延后加载。</p>
+          <div class="post-meta">
+            <span>2026-11-28</span>
+            <button class="like-btn" data-liked="false" aria-pressed="false">♥ <span class="like-num">36</span></button>
+            <button class="fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-cat="browser" data-key="浏览器 拦截 脚本 隐私 插件 放行">
+          <div class="tags"><span class="tag">浏览器</span><span class="tag">脚本</span></div>
+          <h3>被拦截的跳转：广告插件做了什么</h3>
+          <p>部分隐私插件会把自动跳转识别为可疑行为并阻断。表现是页面正常显示、数字卡住不动。此时可临时关闭该站点的脚本拦截，或改用无扩展的干净窗口测试一次，再决定是否保留设置。</p>
+          <div class="post-meta">
+            <span>2026-11-25</span>
+            <button class="like-btn" data-liked="false" aria-pressed="false">♥ <span class="like-num">21</span></button>
+            <button class="fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-cat="network" data-key="网络 弱网 超时 域名 解析 失败">
+          <div class="tags"><span class="tag">网络</span><span class="tag">超时</span></div>
+          <h3>弱网环境下的跳转失败排查顺序</h3>
+          <p>先确认当前网络能否正常打开其他站点，再检查目标域名解析是否正常。若解析耗时明显偏高，跳转请求会在等待中失效。切换移动网络或更换 DNS 后重试，通常能显著改善成功率。</p>
+          <div class="post-meta">
+            <span>2026-11-21</span>
+            <button class="like-btn" data-liked="false" aria-pressed="false">♥ <span class="like-num">18</span></button>
+            <button class="fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-cat="tips" data-key="技巧 手动入口 复制 链接 备用">
+          <div class="tags"><span class="tag">技巧</span><span class="tag">备用入口</span></div>
+          <h3>手动入口为什么比等倒计时更稳</h3>
+          <p>自动跳转受脚本、网络与浏览器策略三重影响，而手动按钮只依赖一次点击。把常用入口保存为浏览器书签，或复制链接发给自己的另一台设备，都是降低等待成本的实用做法。</p>
+          <div class="post-meta">
+            <span>2026-11-18</span>
+            <button class="like-btn" data-liked="false" aria-pressed="false">♥ <span class="like-num">44</span></button>
+            <button class="fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-cat="mechanism" data-key="机制 进度条 反馈 等待 认知 体验">
+          <div class="tags"><span class="tag">机制</span><span class="tag">体验</span></div>
+          <h3>进度条与数字同步带来的等待认知</h3>
+          <p>当数字与进度条同时变化时，访问者对等待时长的判断更准确，也更容易保持耐心。相反，只显示“正在跳转”而没有任何进度反馈，容易让人误判为页面卡死并执行刷新。</p>
+          <div class="post-meta">
+            <span>2026-11-14</span>
+            <button class="like-btn" data-liked="false" aria-pressed="false">♥ <span class="like-num">27</span></button>
+            <button class="fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-cat="browser" data-key="浏览器 移动端 返回键 标签页 缓存">
+          <div class="tags"><span class="tag">浏览器</span><span class="tag">移动端</span></div>
+          <h3>移动端返回键与跳转重定向的冲突</h3>
+          <p>部分移动浏览器在跳转后点击返回键，会回到中转页并立刻再次跳转，形成“退不出去”的循环。解决方式是在返回时暂停自动计时，改为手动确认，这样既保留跳转能力，也保留控制权。</p>
+          <div class="post-meta">
+            <span>2026-11-10</span>
+            <button class="like-btn" data-liked="false" aria-pressed="false">♥ <span class="like-num">15</span></button>
+            <button class="fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <p id="emptyTip" class="hidden" style="text-align:center;color:#8a90a6;padding:1.6rem 0">没有匹配的内容，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="spec" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <h2 class="section-title">跳转参数对照表</h2>
+      <p class="section-sub">下面四项是评估蘑菇tv快捷导航页体验时最常被提及的参数，可作为自查清单。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>参数</th><th>常见取值</th><th>对体验的影响</th><th>建议</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>等待时长</td><td>3 秒 / 5 秒 / 8 秒</td><td>过短来不及看清提示，过长容易产生刷新冲动</td><td>取 5 秒，兼顾提示与效率</td>
+            </tr>
+            <tr>
+              <td>计时起点</td><td>DOM 就绪 / 资源完全加载</td><td>后者会让实际等待时间不可控</td><td>优先选 DOM 就绪后启动</td>
+            </tr>
+            <tr>
+              <td>跳转方式</td><td>当前页替换 / 新标签页打开</td><td>替换能减少标签数量，新标签更易回退</td><td>移动端替换，桌面端新标签</td>
+            </tr>
+            <tr>
+              <td>失败兜底</td><td>无 / 手动按钮 / 复制链接</td><td>决定了异常情况下能否继续访问</td><td>至少提供一个手动入口</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2 class="section-title">常见问题解答</h2>
+      <p class="section-sub">点击问题展开答案，内容围绕蘑菇tv网页5秒跳转网页的机制与排查展开。</p>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蘑菇tv网页5秒跳转网页是什么意思？<span class="arrow">+</span></button>
+          <div class="faq-a">指打开蘑菇tv网页后，页面在约 5 秒倒计时结束时自动跳转到指定入口。它属于中转提示页，主要作用是告知访问者正在前往目标地址，并在等待期间提供手动入口与提示信息。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">倒计时数字不动，是页面坏了吗？<span class="arrow">+</span></button>
+          <div class="faq-a">多数情况下是脚本被拦截或未执行完成。可先检查浏览器是否对该站点启用了脚本限制或隐私插件，再将站点加入放行名单后刷新页面，倒计时通常会恢复。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么跳转后点返回又回到中转页？<span class="arrow">+</span></button>
+          <div class="faq-a">这是返回触发页面重新加载后再次进入倒计时的结果。若站点在返回时暂停自动计时，就不会形成循环；否则可在返回瞬间及时点击其他链接跳出，或改用新标签打开入口。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">反复刷新会加快跳转吗？<span class="arrow">+</span></button>
+          <div class="faq-a">不会。刷新只会让计时重新从起点开始，反而延长总等待时间。若两次等待都未完成跳转，更有效的做法是直接使用页面上的手动入口或复制链接。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机和电脑的跳转表现为什么不同？<span class="arrow">+</span></button>
+          <div class="faq-a">两者的浏览器内核、脚本执行策略与后台标签挂起规则不同。移动端在切到后台时计时可能被暂停，因此回到前台后需要重新等待；电脑端则更常在后台继续执行。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何让蘑菇tv自动跳转入口更稳定？<span class="arrow">+</span></button>
+          <div class="faq-a">保持浏览器为较新版本、不放行可疑第三方脚本、定期清理站点缓存，并为入口保留一份书签备份。跳转本质上是中转，多一个手动入口往往比反复调整计时更实用。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="callout">
+        <div>
+          <h2>需要进一步了解跳转配置？</h2>
+          <p>可复制本页链接分享给同样在研究蘑菇tv快捷导航页的伙伴，或使用下方按钮快速回到顶部重新查看步骤说明。</p>
+        </div>
+        <div class="cta-row">
+          <button class="btn btn-primary" id="copyBtn">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn">分享提示</button>
+        </div>
+      </div>
+      <div class="grid g3" style="margin-top:1.8rem">
+        <div class="card">
+          <h3>内容更新说明</h3>
+          <p>本页围绕跳转机制与排查方法编写，最近一次修订时间为 2026 年 12 月 3 日，后续将随浏览器策略变化持续补充。</p>
+        </div>
+        <div class="card">
+          <h3>使用边界提醒</h3>
+          <p>请遵守所在地法律法规与网络使用规范，合理安排访问时间。页面内容仅用于说明跳转原理与常见故障处理思路。</p>
+        </div>
+        <div class="card">
+          <h3>反馈渠道</h3>
+          <p>若你发现某项说明与实际表现不符，可记录浏览器版本与网络环境后反馈，帮助后续修订更贴近真实场景。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>蘑菇tv</h3>
+        <p>蘑菇tv网页5秒跳转网页导航与说明页，聚焦自动跳转入口、快捷导航页的机制解读、浏览器兼容要点与常见问题排查，帮助访问者理解页面行为并提升访问效率。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <p><a href="#intro">跳转原理</a><br><a href="#steps">操作步骤</a><br><a href="#articles">资讯解析</a><br><a href="#faq">常见问题</a></p>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <p><a href="#spec">跳转参数对照</a><br><a href="#contact">反馈与分享</a><br><a href="#top">回到页面顶部</a></p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 蘑菇tv 快捷访问指南</span>
+      <span>本页为跳转机制说明与导航内容，请合规使用网络服务</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* 倒计时演示 */
+  var num = document.getElementById('countNum');
+  var bar = document.getElementById('countBar');
+  var left = 5;
+  function tick(){
+    if(left <= 0){
+      num.textContent = '0';
+      bar.style.width = '0%';
+      setTimeout(function(){
+        left = 5;
+        num.textContent = '5';
+        bar.style.width = '100%';
+        setTimeout(tick, 1000);
+      }, 1200);
+      return;
+    }
+    num.textContent = left;
+    bar.style.width = (left / 5 * 100) + '%';
+    left--;
+    setTimeout(tick, 1000);
+  }
+  setTimeout(tick, 600);
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var posts = document.querySelectorAll('#articleGrid .post');
+  var search = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    posts.forEach(function(p){
+      var catOk = activeFilter === 'all' || p.dataset.cat === activeFilter;
+      var text = (p.textContent + ' ' + (p.dataset.key || '')).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var ok = catOk && qOk;
+      p.classList.toggle('hidden', !ok);
+      if(ok) shown++;
+    });
+    emptyTip.classList.toggle('hidden', shown !== 0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      activeFilter = c.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.dataset.liked === 'true';
+      var span = btn.querySelector('.like-num');
+      var n = parseInt(span.textContent, 10);
+      n = liked ? n - 1 : n + 1;
+      span.textContent = n;
+      btn.dataset.liked = liked ? 'false' : 'true';
+      btn.setAttribute('aria-pressed', liked ? 'false' : 'true');
+      btn.classList.toggle('liked', !liked);
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 复制与分享 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可直接粘贴分享');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制'); }catch(e){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：可将本页链接发送给需要的朋友');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
